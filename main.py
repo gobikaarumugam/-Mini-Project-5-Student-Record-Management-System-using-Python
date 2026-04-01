@@ -1,0 +1,43 @@
+1. ProjectTitle
+StudentRecordManagementSystemusingPython
+2.ProblemStatement
+Todesignanddevelop aprogramthatstores student details and calculates their
+academic
+performance(totalandaveragemarks).Thesystemshouldtakestudentinformationasinput
+and displaythe results in anorganizedformat.
+3.Objective
+Tostorestudentpersonal andacademicdetails
+Tocalculatetotalmarks obtainedbyastudent
+Tocomputeaveragemarks
+ToimplementfunctionsinPythonformodularprogramming
+4.ToolsUsed
+Python3
+VSCode/IDLE
+5.Description
+Thisprojectisbasedontheconceptofasimplestudentrecordsystem.Theprogram
+collects basic detailssuch as student name, registernumber, andmarksindifferent
+subjects. It then processes the data to calculate the total and average marks.
+lear format.
+Functions are used toperform calculations, makingthe program more structured and
+reusable.Theoutputdisplaysallthestudentinformationalongwithcalculatedresultsina
+c
+6.Algorithm
+1. Starttheprogram
+2.Definea function tocalculatetotalmarks
+3
+.Definea functiontocalculateaveragemarks
+4. Inputstudentnameandregisternumber
+5. Inputmarksofthreesubjects
+6. Callthetotalfunctiontocalculatetotalmarks
+7.Calltheaveragefunctiontocalculateaverage
+8. Displaystudentdetails
+9. Displaytotalandaveragemarks
+10. Stoptheprogram
+
+9.Result
+Theprogramsuccessfullystoresstudentdetailsandcalculatesthetotalandaveragemarks
+usingPython functions. Itdisplays the student record in a clearand structuredformat.
+10.Conclusion
+Theprogramsuccessfullycalculatesthetotal and
+averagemarksofastudent. It demonstrates basic Pythonconcepts like
+input, processing, andoutput
